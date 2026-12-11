@@ -1,0 +1,63 @@
+1
+PG01
+Main Stage
+Area Utara
+50000
+1
+PG02
+Sunset Stage
+Area Pantai
+15000
+1
+PG03
+Neon Tent
+Area Timur
+8000
+5
+PG01
+PF03
+Dewa 19
+20:00
+21:30
+5
+PG01
+PF01
+Nadin Amizah
+16:00
+17:00
+5
+PG01
+PF02
+Tulus
+17:30
+18:45
+5
+PG02
+PF04
+Hindia
+17:00
+18:00
+5
+PG02
+PF05
+Pamungkas
+19:00
+20:00
+5
+PG03
+PF08
+Sheila On 7
+21:00
+22:30
+5
+PG03
+PF06
+Rich Brian
+18:00
+18:45
+5
+PG03
+PF07
+Eclat
+19:15
+20:00
